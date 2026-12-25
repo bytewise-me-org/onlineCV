@@ -8,18 +8,16 @@ section:
   template: sections/about.html
 
 # your designation
-designation: Customer Success Engineer
+designation: Senior Technical Support Engineer
 # your company information
 company:
   #name: Cisco (.ıIı..ıIı.)
-  name: ≪·Kentik
-  url: "https://kentik.com"
+  name: Infoblox (Kentik)
+  url: "https://www.infoblox.com"
 
 # your resume. this file path should be relative to you "static" directory
 #resume: "files/resume.pdf"
 resourceLinks:
-- title: "Printable CV"
-  url: "https://becos76.github.io/printCV/"
 - title: "Blog"
   url: "https://net4fungr.github.io"
 - title: "Website"
@@ -31,10 +29,14 @@ resourceLinks:
 
 
 # a summary about you
-summary: 'I am a passionate Network Engineer with a solid technical background of more than 25 years 
-and a proven record in implementing and supporting both Enterprise and Service Provider network projects and technology. 
-The additional knowledge acquired on computer systems, databases, scripting languages and software applications, adds to 
-the strong analytical skills gained so far and expand on the solid commitment to customer satisfaction via successful project delivery.'
+summary: 'I am a Network Engineer with more than 25 years of experience in designing, delivering and troubleshooting Enterprise and Service Provider networks,
+with roles at Kentik (now part of Infoblox), Cisco CX Professional Services, Liberty Global and Fraport Greece.
+In recent years my focus has expanded from carrier-grade routing and switching into network observability, streaming telemetry, software-driven automation and cloud-native networking.
+<br><br>
+Outside my day job I build and share telemetry and automation projects on [GitHub](https://github.com/becos76) and on my [blog](https://net4fungr.github.io),
+and I run [ByteWise Network Services](https://bytewise.me), my independent network engineering consultancy in Greece.
+<br><br>
+**Languages:** Greek (native), English (full professional), French (limited working)'
 
 # your social links
 # give as many as you want. use font-awesome for the icons.
@@ -82,7 +84,7 @@ badges:
   url: "https://www.credly.com/badges/0f4389fb-464f-4ced-91cf-e66ad517c676"
   badge: "https://images.credly.com/size/680x680/images/f28f1d88-428a-47f6-95b5-7da1dd6c1000/KCNA_badge.png"
 - type: certification
-  name: AWS Cloud Practicioner
+  name: AWS Cloud Practitioner
   url: "https://www.credly.com/badges/8f2a4a6d-676c-4859-aa5f-83a47bcadb5b"
   badge: "https://images.credly.com/size/680x680/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png"
 # - type: certification

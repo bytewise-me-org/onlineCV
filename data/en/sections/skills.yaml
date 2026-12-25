@@ -10,34 +10,36 @@ section:
 # Your Skills.
 # Give a summary of you each skill in the summary section.
 skills:
-- name: Network Management
-  logo: "/images/nms.jpg"
-  summary: "Professional experience in various vendor's NMS products including Cisco Prime and EPNM, HPE OpenView NNM and IMC, as well as MRTG and open source products like Cacti and Nagios."
+- name: Network Observability
+  logo: "/images/neteng.png"
+  summary: "Hands-on experience with NetFlow, sFlow and IPFIX analytics, BGP and peering visibility, SNMP and model-driven streaming telemetry (gNMI, gNMIc, Telegraf). Daily work with the Kentik platform, plus Grafana dashboards and Zabbix."
+- name: Network Automation & NetDevOps
+  logo: "/images/auto.png"
+  summary: "Building automation and validation tools with Python, Nornir, Ansible, Event-Driven Ansible, REST APIs and webhooks. Git workflows and CI/CD with GitLab CI and GitHub Actions, and Source of Truth platforms (NetBox, Nautobot). Experience with Cisco NSO, YANG data modeling and pytest. AI assistants such as Claude Code for scripting, debugging and documentation."
 - name: Service Provider
   logo: "/images/sp.png"
-  summary: "Highly skilled in design, implementation and operation of SP netwroks. Products include Cisco 76xx and ASR routers and Juniper MX familly. Experience in ISIS, LDP, MPLS, BGP protocols and MP-BGP, L3VPN, VPLS services. Beginner level in Segment Routing"
+  summary: "Highly skilled in design, implementation and operation of SP networks. Products include Cisco 76xx and ASR routers (IOS-XR/XE) and the Juniper MX family. Experience in IS-IS, OSPF, LDP, MPLS, BGP and MP-BGP, L3VPN, L2VPN / VPLS services, Segment Routing and DDoS mitigation."
 - name: Enterprise Routing & Switching
   logo: "/images/lan.jpg"
-  summary: "Highly skilled in design, implementation and operation of enterprise networks. Products include Cisco Catalyst switches and ISR routers as well as HPE's portfolio." 
-  url: "https://golang.org/"
-- name: Virtualization
-  logo: "/images/qemu.png"
-  summary: "VMWare ESXi, Qemu KVM, Oracle VirtualBox. Experience comes mainly from running simulation LABs for network related products (HW or SW) and technologies. Frequently used products: CML, EVE-NG, PyVXR."
-  url: "https://kubernetes.io/"
-- name: Network Automation
-  logo: "/images/auto.png"
-  summary: "Beginner level in Python and network automation libraries like Netmiko and NAPALM. Exposure to Ansible and Terraform. Good grasp of YANG data modeling, structured data presentation YAML/JSON and API consumption."
-  url: "https://github.com/networktocode/awesome-network-automation"
-- name: Containerisation
+  summary: "Highly skilled in design, implementation and operation of enterprise networks, including campus LAN and wireless. Products include Cisco Catalyst switches and ISR routers as well as HPE's portfolio."
+- name: Network Management
+  logo: "/images/nms.jpg"
+  summary: "Professional experience in various vendors' NMS products including Cisco Prime and EPNM, Crosswork, HPE OpenView NNM and IMC, as well as MRTG and open source products like Cacti and Nagios."
+- name: Delivery & Consulting
+  logo: "/images/case.png"
+  summary: "Full project lifecycle delivery, HLD / LLD and documentation, test plans and acceptance testing, implementation and migration, customer workshops and training, technical leadership and mentoring."
+- name: Cloud Native & Containers
   logo: "/images/k8s.png"
-  summary: "Beginner level in docker and kubernetes environments. Good grasp of microservices concepts."
-  url: "https://kubernetes.io/"
-- name: DataCentre
+  summary: "Working with Docker, Kubernetes and Cilium, backed by the KCNA and Cilium Certified Associate certifications. Good grasp of microservices concepts."
+- name: Virtualization & Network Labs
+  logo: "/images/qemu.png"
+  summary: "Running simulation labs to reproduce and validate network scenarios with containerlab, netlab, CML, EVE-NG and PyVXR. Experience with VMware ESXi, Qemu KVM and Oracle VirtualBox."
+- name: Data Centre
   logo: "/images/dc.png"
-  summary: "Deployment and operation of multi-vendor HW servers and SAN systems. Experience in Cisco Nexus product familly. Exposure to VMWare Vcentre virtualization environment."
+  summary: "Deployment and operation of multi-vendor HW servers and SAN systems. Experience in the Cisco Nexus product family and exposure to Cisco ACI and VMware vCenter."
 - name: Security
   logo: "/images/sec.png"
-  summary: "Exposure in Cisco ASA, Fortigate and Checkpoint Firewalls. Design and implementation of Cisco ISE security solution."
+  summary: "Exposure to Cisco ASA, Fortigate and Check Point firewalls. Design and implementation of the Cisco ISE security solution."
 - name: Databases
   logo: "/images/db.png"
-  summary: "Past experience in administering highly available Oracle Databases in various Unix/linux flavours."
+  summary: "Past experience in administering highly available Oracle Databases in various Unix/Linux flavours."
