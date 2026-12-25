@@ -12,6 +12,8 @@ section:
 buttons:
 - name: All
   filter: "all"
+- name: Open Source
+  filter: "opensource"
 - name: Freelancing
   filter: "freelance"
 - name: Technical Trainings
@@ -23,18 +25,50 @@ buttons:
 
 # your projects
 projects:
+#Open source
+- name: flow-vs-snmp
+  logo: "images/nms.jpg"
+  role: Author
+  timeline: "2026"
+  url: "https://github.com/becos76/flow-vs-snmp"
+  summary: A Python / Streamlit diagnostic tool that compares flow-derived interface rates with SNMP and NMS counters over the Kentik Query API, to spot gaps, sampling effects and timestamp offsets.
+  tags: ["opensource","Python","Streamlit","Kentik API","Docker","GitHub Actions","pytest"]
+- name: kentik-device-renamer
+  logo: "images/auto.png"
+  role: Author
+  timeline: "2026"
+  url: "https://github.com/becos76/kentik-device-renamer"
+  summary: An unofficial tool for safe bulk changes over the Kentik Device API. It does a dry run by default, validates before each change, verifies after it and keeps before / after snapshots.
+  tags: ["opensource","Python","REST API","Kentik API"]
+- name: Event-driven telemetry for DDoS mitigations
+  logo: "images/auto.png"
+  role: Author
+  timeline: "2024"
+  url: "https://github.com/becos76/kentik-eda"
+  summary: A Kentik alert webhook triggers Event-Driven Ansible to start a Telegraf gNMI collector, which streams BGP Flowspec counters from IOS-XR into Kentik NMS and stops when no mitigations remain. Read the [blog post](https://net4fungr.github.io/posts/modern-nms/).
+  tags: ["opensource","Event-Driven Ansible","gNMI","Telegraf","BGP Flowspec","IOS-XR"]
+- name: Custom SNMP and streaming telemetry metrics
+  logo: "images/nms.jpg"
+  role: Author
+  timeline: "2024"
+  url: "https://github.com/becos76/kentik-custom-metrics"
+  summary: Junos firewall filter counters and policers (SNMP and gNMI) and IOS-XR Flowspec data, collected with the Kentik Universal Agent and Starlark transforms. Read the [blog post](https://net4fungr.github.io/posts/kustom-metrics/).
+  tags: ["opensource","gNMI","SNMP","Starlark","Junos","IOS-XR"]
+
 #Freelancer
 - name: Network Migrations
   logo: "images/nauto.jpg"
-  role: Network Automation Engineer
-  summary: Producing service migration scripts written in Python using the Nornir framework. Services were mainly L2 E-LAN and L2-VPN from IOS-XE to IOS-XR.
+  role: Network Automation Engineer (part-time)
+  timeline: "Apr 2023 - Jun 2024"
+  summary: Producing service migration scripts for Space Hellas, written in Python using the Nornir framework, to make migrations repeatable and verifiable. Services were mainly L2 E-LAN and L2-VPN from IOS-XE to IOS-XR.
   tags: ["freelance","Python","IOS-XE", "IOS-XR", "L2VPN"]
 
 - name: NetDevOps
   logo: "images/nauto.jpg"
-  role: Network Automation Engineer
-  summary: Operation and support of a GitLab pipeline in delivering a two-instance NautoBot application for the provisioning and service activation of various network devices and services.
-  tags: ["freelance","GitLab","NautoBot", "Pacemaker", "Zabbix"]
+  role: Network Automation Engineer (part-time)
+  timeline: "Apr 2023 - Jun 2024"
+  summary: Operation and support of a GitLab pipeline in delivering a two-instance Nautobot application for the SYZEFXIS II public-sector network at Space Hellas, for the provisioning and service activation of various network devices and services.
+  tags: ["freelance","GitLab","Nautobot", "Docker", "Pacemaker", "Zabbix"]
 
 
 - name: Wireless Network
@@ -93,13 +127,13 @@ projects:
   logo: "images/ise.jpg"
   role: Instructor
   timeline: "January 2019"
-  summary: This was a 2 day classroom ILT course delivered on behalf of a greek learning institure to 10 students.
-  tags: ["instructor","Cisco ISE", "securitry"]
+  summary: This was a 2 day classroom ILT course delivered on behalf of a Greek learning institute to 10 students.
+  tags: ["instructor","Cisco ISE", "security"]
 - name: Introduction to Junos Operating System
   logo: "images/junos.png"
   role: Instructor
   timeline: "November 2018"
-  summary: This was a 3 day classroom ILT course delivered on behalf of a greek learning institure to 8 students.
+  summary: This was a 3 day classroom ILT course delivered on behalf of a Greek learning institute to 8 students.
   tags: ["instructor","JunOS", "routing"]
 - name: Basic HPE Networking (Comware/ProVision switches)
   logo: "images/hpe.png"
@@ -128,13 +162,13 @@ projects:
 - name: CiscoWorks LAN Management Solution (LMS)
   logo: "images/cisco.png"
   role: Instructor
-  timeline: "Septemer 2010"
+  timeline: "September 2010"
   summary: This was a single day hands on Transfer of Information training delivered as part of a project delivery with Intracom Telecom.
   tags: ["instructor","Cisco", "NMS"]
 - name: Cisco Security Device Manager (SDM)
   logo: "images/cisco.png"
   role: Instructor
-  timeline: "Septemer 2010"
+  timeline: "September 2010"
   summary: This was a single day hands on Transfer of Information training delivered as part of a project delivery with Intracom Telecom.
   tags: ["instructor","Cisco", "security"]
 - name: Cisco IP Solution Centre (ISC) 5.2
@@ -164,7 +198,7 @@ projects:
   role: Software Developer
   timeline: "Nov 2000 - Dec 2001"
   summary: While on my military service, I contributed to the development of an X Window System application for the communication of tactical data between battle ships using the C Programming Language. On the side, I was administering four end stations running RedHat Linux 6.1 supporting the development of the above application. DNS, NFS, NIS and SAMBA server administration.
-  tags: ["intern","linux", "administration", "C languge", "programming"]
+  tags: ["intern","linux", "administration", "C language", "programming"]
 
 
 #Volunteer
